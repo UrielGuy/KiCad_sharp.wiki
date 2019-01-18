@@ -1,6 +1,6 @@
 Drawings layer are either the EdgeCuts, FSilk or BSilk layers. You can draw lines, circles, arcs, and text.
 Text is text, Just look at the AddText method. 
-For all of the other the trick is you can continuously draw - every time an arc or a line ends the library saves all of the details to continue drawing from the same point. All of the methods called "Continue... " make use of that and allow various ways to continue. To set a start point either draw a line/arc with a begining and an end, or my prefered method - call SetTraceStart, which takes a Pad, a point or a via.
+For all of the other the trick is you can continuously draw - every time an arc or a line ends the library saves all of the details to continue drawing from the same point. All of the methods called "Continue... " make use of that and allow various ways to continue. To set a start point either draw a line/arc with a beginning and an end. in the future I'll add an equivalent of SetTraceStart.
 
 My favorite feature: continue line with an arc of a certain angle. useful for boards with rounded corners:
 
