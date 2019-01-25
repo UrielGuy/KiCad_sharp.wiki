@@ -1,0 +1,3 @@
+Use this member of the PCB class to add and manage footprints on a pcb.
+AddComponent will add a component, taking the footprint from the configured KiCad libraries (You will need to chage some setting if using non Windows 64bit installation of KiCad), with support for local or GitHub libraries.
+Every component has a Pads property. these are NOT zero based! Pads are according to the numbers in the footprint, usually 1 based.
