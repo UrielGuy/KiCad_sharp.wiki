@@ -1,0 +1,1 @@
+Some helper functions, My favorite is `PointOnCircle` and `AngleOf`, both very useful for working with arcs. results are always in degrees, to work with KiCad
